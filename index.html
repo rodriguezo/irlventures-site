@@ -1,57 +1,98 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>IRL Ventures LLC</title>
-<meta name="description" content="IRL Ventures LLC is a privately held company. It runs a private, read-only application for its owner's own financial accounts.">
-<style>
-  :root { --ink:#1d1f23; --muted:#5b6170; --line:#e3e5ea; --bg:#fbfbfa; --accent:#24446b; }
-  @media (prefers-color-scheme: dark) {
-    :root { --ink:#e8e9ec; --muted:#a3a8b3; --line:#2e323a; --bg:#15171b; --accent:#9db8de; }
-  }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink);
-         font: 17px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
-  main { max-width: 680px; margin: 0 auto; padding: 72px 24px 56px; }
-  h1 { font-size: 30px; line-height:1.2; margin: 0 0 6px; letter-spacing:-0.01em; }
-  .tag { color: var(--muted); margin: 0 0 40px; }
-  h2 { font-size: 15px; text-transform: uppercase; letter-spacing: .08em; color: var(--accent);
-       margin: 40px 0 10px; padding-top: 24px; border-top: 1px solid var(--line); }
-  p, li { margin: 0 0 12px; }
-  ul { padding-left: 20px; margin: 0 0 12px; }
-  a { color: var(--accent); }
-  footer { color: var(--muted); font-size: 14px; margin-top: 48px; }
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IRL Ventures LLC</title>
+  <meta name="description" content="IRL Ventures LLC is a privately held company based in Miami, Florida. Our software portfolio includes CalmRelay.">
+  <link rel="canonical" href="https://irlventures.xyz/">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23265782'/%3E%3Cpath fill='white' d='M4 26L17 5V26ZM19 26V10L28 26Z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "IRL Ventures LLC",
+      "url": "https://irlventures.xyz/",
+      "email": "info@irlventures.xyz",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Miami",
+        "addressRegion": "FL",
+        "addressCountry": "US"
+      }
+    }
+  </script>
 </head>
 <body>
-<main>
-  <h1>IRL Ventures LLC</h1>
-  <p class="tag">A privately held company.</p>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header>
+    <a class="wordmark" href="/" aria-current="page">IRL Ventures</a>
+    <nav aria-label="Main">
+      <a href="/#portfolio">Portfolio</a>
+      <a href="/#company">Company</a>
+      <a href="/#contact">Contact</a>
+    </nav>
+  </header>
 
-  <h2>What we do</h2>
-  <p>IRL Ventures LLC is a holding company for its owner's private ventures. It also runs a small internal application that brings the owner's own financial accounts together in one place for record keeping and reporting.</p>
+  <main id="main" tabindex="-1">
+    <div class="hero">
+      <h1>IRL Ventures LLC</h1>
+      <p class="intro">IRL Ventures LLC is a privately held company in Miami, Florida that builds and operates small software products.</p>
+    </div>
 
-  <h2>The application</h2>
-  <ul>
-    <li><strong>Private and internal.</strong> It is not offered to the public. There are no sign-ups and no outside users.</li>
-    <li><strong>Own accounts only.</strong> It connects only to accounts held by the company's owner and the owner's household, with their consent, through Plaid.</li>
-    <li><strong>Read-only.</strong> It reads balances and transactions. It cannot move money, place trades or change anything at a financial institution.</li>
-  </ul>
+    <section id="portfolio">
+      <h2>Portfolio</h2>
+      <article class="venture">
+        <h3>CalmRelay</h3>
+        <p>An app that filters hard messages so you can read them calmly and reply clearly.</p>
+        <a href="https://calmrelay.com">calmrelay.com<span aria-hidden="true"> ↗</span></a>
+      </article>
+    </section>
 
-  <h2 id="privacy">Data and privacy</h2>
-  <ul>
-    <li>Account data is used only to produce the owner's own records and reports.</li>
-    <li>Data is never sold, never shared with third parties for their own use, and never used for advertising.</li>
-    <li>Sign-in to a financial institution happens directly with that institution or with Plaid. The application never sees or stores bank passwords.</li>
-    <li>Access keys are kept in an encrypted password manager, and data is stored on private storage controlled by the owner.</li>
-    <li>An account holder can disconnect at any time, at their financial institution or at <a href="https://my.plaid.com">my.plaid.com</a>.</li>
-  </ul>
+    <section id="company">
+      <h2>Company</h2>
+      <dl>
+        <div>
+          <dt>Legal name</dt>
+          <dd>IRL Ventures LLC</dd>
+        </div>
+        <div>
+          <dt>Type</dt>
+          <dd>Florida limited liability company</dd>
+        </div>
+        <div>
+          <dt>Document number</dt>
+          <dd>L22000236033</dd>
+        </div>
+        <div>
+          <dt>Formed</dt>
+          <dd>May 2022</dd>
+        </div>
+        <div>
+          <dt>Location</dt>
+          <dd>Miami, Florida</dd>
+        </div>
+        <div>
+          <dt>Managers</dt>
+          <dd>Oscar Hernan Rodriguez</dd>
+          <dd>Maria Camila Rodriguez</dd>
+        </div>
+      </dl>
+    </section>
 
-  <h2>Contact</h2>
-  <p><a href="mailto:oscar@irlventures.xyz">oscar@irlventures.xyz</a></p>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p><a href="mailto:info@irlventures.xyz">info@irlventures.xyz</a></p>
+    </section>
+  </main>
 
-  <footer>© 2026 IRL Ventures LLC</footer>
-</main>
+  <footer>
+    <small>© 2026 IRL Ventures LLC</small>
+    <nav aria-label="Footer">
+      <a href="/internal-app/">Internal tools</a>
+      <a href="/privacy/">Privacy</a>
+    </nav>
+  </footer>
 </body>
 </html>
