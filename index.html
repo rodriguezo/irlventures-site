@@ -6,7 +6,7 @@
   <title>IRL Ventures LLC</title>
   <meta name="description" content="IRL Ventures LLC is a privately held company based in Miami, Florida. Our software portfolio includes CalmRelay.">
   <link rel="canonical" href="https://irlventures.xyz/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23265782'/%3E%3Cpath fill='white' d='M4 26L17 5V26ZM19 26V10L28 26Z'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -4 44 44'%3E%3Crect x='-3' y='-4' width='44' height='44' rx='8' fill='%23faf8f3'/%3E%3Cpath fill='%23112942' d='M1 34 22 1 17 34Z'/%3E%3Cpath fill='%23e4643d' d='M21 34 24 12 37 34Z'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/styles.css">
   <script type="application/ld+json">
     {
@@ -26,72 +26,123 @@
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
-  <header>
-    <a class="wordmark" href="/" aria-current="page">IRL Ventures</a>
+  <header class="wrap">
+    <a class="wordmark" href="/" aria-current="page">
+      <svg width="38" height="36" viewBox="0 0 38 36" aria-hidden="true">
+        <path fill="currentColor" d="M1 34 22 1 17 34Z"/>
+        <path fill="#e4643d" d="M21 34 24 12 37 34Z"/>
+      </svg>
+      IRL Ventures
+    </a>
     <nav aria-label="Main">
+      <a href="/#approach">Approach</a>
       <a href="/#portfolio">Portfolio</a>
-      <a href="/#company">Company</a>
-      <a href="/#contact">Contact</a>
+      <a href="/#leadership">Leadership</a>
+      <a class="contact-link" href="/#contact">Contact <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
     </nav>
   </header>
 
   <main id="main" tabindex="-1">
-    <div class="hero">
-      <h1>IRL Ventures LLC</h1>
-      <p class="intro">IRL Ventures LLC is a privately held company in Miami, Florida that builds and operates small software products.</p>
+    <div class="hero wrap">
+      <div class="hero-copy">
+        <p class="label">Miami, Florida <span class="separator"></span> Est. 2022</p>
+        <h1>Software for<br><em>real life</em><span>.</span></h1>
+        <p class="intro">IRL Ventures LLC is a privately held company that builds and operates small, privacy-respecting software products.</p>
+        <a class="button" href="#portfolio">Explore portfolio
+          <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg>
+        </a>
+      </div>
+      <img class="bay" src="/assets/bay.svg" alt="" width="800" height="520">
     </div>
 
-    <section id="portfolio">
-      <h2>Portfolio</h2>
-      <article class="venture">
-        <h3>CalmRelay</h3>
-        <p>An app that filters hard messages so you can read them calmly and reply clearly.</p>
-        <a href="https://calmrelay.com">calmrelay.com<span aria-hidden="true"> ↗</span></a>
+    <section id="approach" class="wrap band">
+      <h2 class="label">Our approach</h2>
+      <div class="principles">
+        <div>
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <circle cx="22" cy="22" r="18"/>
+            <circle cx="22" cy="22" r="11"/>
+            <circle cx="22" cy="22" r="4.5" fill="var(--accent)" stroke="none"/>
+          </svg>
+          <h3>Small by design</h3>
+          <p>We give each product a clear purpose and keep its features focused on that job.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <path d="M22 3c5 4 11 6 16 7v9q0 14-16 22Q6 33 6 19v-9c5-1 11-3 16-7Z"/>
+            <path d="m15 21 5 5 10-11" stroke="var(--accent)" stroke-width="2.6"/>
+          </svg>
+          <h3>Private by default</h3>
+          <p>We build privacy into our products from the start. We never sell user data.</p>
+        </div>
+        <div>
+          <svg viewBox="0 0 44 44" aria-hidden="true">
+            <g stroke="var(--accent)">
+              <path d="M12 25a10 10 0 0 1 20 0" fill="var(--accent)"/>
+              <path d="M22 4v5M7 10l4 4m26-4-4 4M2 19l5 1m35-1-5 1"/>
+            </g>
+            <path d="M2 26h40M7 32h30m-23 6h16"/>
+          </svg>
+          <h3>Made for real life</h3>
+          <p>We start with everyday situations, like finding the right words for a difficult reply.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="wrap band">
+      <h2 class="label">Portfolio</h2>
+      <article class="product">
+        <div class="details">
+          <h3><img src="/assets/calmrelay-icon.png" alt="" width="60" height="60">CalmRelay</h3>
+          <p class="intro">CalmRelay filters hard messages so you can read them calmly and reply clearly.</p>
+          <ul>
+            <li>Choose how much to filter, from a light touch to just the facts.</li>
+            <li>Check the original message when it’s kept.</li>
+            <li>Review a calmer version of your reply and decide what to send.</li>
+            <li>Export your messages as a PDF.</li>
+          </ul>
+          <p class="status">Coming to the App Store for iPhone. Early access by invitation.</p>
+          <a class="button" href="https://calmrelay.com">Visit CalmRelay <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
+        </div>
+        <div class="preview">
+          <img src="/assets/calmrelay-screen-original.png" width="506" height="1100" loading="lazy"
+               alt="CalmRelay on iPhone showing a neutral summary of a Friday pickup request with the original wording expanded below.">
+        </div>
       </article>
+      <p class="tools">We also run a <a href="/internal-app/">private finance application</a> for internal use.</p>
     </section>
 
-    <section id="company">
-      <h2>Company</h2>
-      <dl>
-        <div>
-          <dt>Legal name</dt>
-          <dd>IRL Ventures LLC</dd>
-        </div>
-        <div>
-          <dt>Type</dt>
-          <dd>Florida limited liability company</dd>
-        </div>
-        <div>
-          <dt>Document number</dt>
-          <dd>L22000236033</dd>
-        </div>
-        <div>
-          <dt>Formed</dt>
-          <dd>May 2022</dd>
-        </div>
-        <div>
-          <dt>Location</dt>
-          <dd>Miami, Florida</dd>
-        </div>
-        <div>
-          <dt>Managers</dt>
-          <dd>Oscar Hernan Rodriguez</dd>
-          <dd>Maria Camila Rodriguez</dd>
-        </div>
-      </dl>
-    </section>
+    <div class="wrap band company" id="company">
+      <section id="leadership">
+        <h2 class="label">Leadership</h2>
+        <ul>
+          <li><h3>Oscar Hernan Rodriguez</h3>Manager</li>
+          <li><h3>Maria Camila Rodriguez</h3>Manager</li>
+        </ul>
+      </section>
+      <section>
+        <h2 class="label">Company facts</h2>
+        <dl>
+          <div><dt>Legal name</dt><dd>IRL Ventures LLC</dd></div>
+          <div><dt>Type</dt><dd>Florida limited liability company</dd></div>
+          <div><dt>Document number</dt><dd>L22000236033</dd></div>
+          <div><dt>Formed</dt><dd>May 2022</dd></div>
+          <div><dt>Location</dt><dd>Miami, Florida</dd></div>
+        </dl>
+      </section>
+    </div>
 
-    <section id="contact">
-      <h2>Contact</h2>
-      <p><a href="mailto:info@irlventures.xyz">info@irlventures.xyz</a></p>
+    <section id="contact" class="wrap band">
+      <h2 class="label">Get in touch</h2>
+      <a href="mailto:info@irlventures.xyz">info@irlventures.xyz <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
     </section>
   </main>
 
-  <footer>
+  <footer class="wrap">
     <small>© 2026 IRL Ventures LLC</small>
     <nav aria-label="Footer">
-      <a href="/internal-app/">Internal tools</a>
       <a href="/privacy/">Privacy</a>
+      <a href="/internal-app/">Internal app</a>
     </nav>
   </footer>
 </body>
