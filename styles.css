@@ -11,6 +11,9 @@
   --sky: #dce7ed;
   --light: #f2f5f5;
   --glow: #ffe8ce38;
+  --azure: #246d97;
+  --aura: #72aedb47;
+  --ember: #ff8a494a;
   --shadow: 0 10px 32px #10294509, 0 2px 5px #10294505;
   --display: Georgia, "Times New Roman", serif;
   --gutter: max(1.25rem, 7.5vw);
@@ -30,6 +33,9 @@
     --sky: #213751;
     --light: #354e69;
     --glow: #d77e5112;
+    --azure: #85d0ff;
+    --aura: #439dd642;
+    --ember: #ff815546;
     --shadow: 0 10px 32px #0002;
   }
 }
@@ -223,12 +229,28 @@ nav [aria-current] { text-decoration: underline; }
 .hero h1 em { letter-spacing: -0.06em; }
 .hero .intro { max-width: 84%; }
 
-.bay {
+.field {
   position: absolute;
-  right: -5.5%;
-  width: 61%;
-  pointer-events: none;
+  right: -3.5%;
+  width: 56%;
+  aspect-ratio: 1.44;
 }
+
+.field, .preview.bloom {
+  color: var(--azure);
+  background: radial-gradient(circle closest-side, var(--ember), transparent 62%),
+              radial-gradient(circle closest-side, transparent 25%, var(--aura) 70%, transparent);
+}
+
+.field > *, .bloom > * {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Keep the static artwork until the canvas has painted successfully. */
+.field.rendered > svg, .bloom.rendered > svg { visibility: hidden; }
 
 .band {
   border-top: 1px solid var(--rule);
@@ -376,10 +398,8 @@ li::marker { color: var(--accent); }
   box-shadow: 0 0 0 2px #728092, 0 25px 50px #0d203b38;
 }
 
-.waves svg {
-  position: absolute;
-  width: 100%;
-  height: 100%;
+.preview.bloom {
+  background-color: var(--sky);
 }
 
 /* Company */
@@ -458,7 +478,6 @@ strong { color: var(--ink); }
 
 @media (max-width: 65rem) {
   :root { --gutter: 5vw; }
-  .bay { right: -4%; width: 58%; }
   .principles { gap: 4vw; }
   .principles > div + div::before { left: -2vw; }
   .company { grid-template-columns: 0.85fr 1.15fr; }
@@ -498,7 +517,7 @@ strong { color: var(--ink); }
   .hero h1 { font-size: clamp(2.25rem, 11.65vw, 5rem); margin-top: 1rem; }
   .hero .intro { max-width: 26em; margin: 1.25rem auto 0; }
   .hero .button { margin-top: 1.5rem; }
-  .bay { position: static; width: min(108%, 32rem); margin-top: 1.25rem; }
+  .field { position: relative; right: auto; width: min(108%, 32rem); margin-top: 1.25rem; }
 
   .principles, .company, .product { grid-template-columns: 1fr; }
   .principles { gap: 1.8rem; }
@@ -509,7 +528,7 @@ strong { color: var(--ink); }
 
   .details { padding: clamp(1.25rem, 5vw, 2.5rem); }
   .preview { height: min(106vw, 30rem); }
-  .waves { height: min(48vw, 21rem); }
+  .bloom { height: min(48vw, 21rem); }
   .preview img {
     width: min(72vw, 20rem);
     border-radius: min(10vw, 2.7rem);
@@ -530,3 +549,6 @@ strong { color: var(--ink); }
   dt { font-size: 0.8125rem; }
   dd { text-align: left; }
 }
+
+/* Second line under a portfolio intro */
+.detail { margin-top: 0.75rem; color: var(--muted, inherit); }

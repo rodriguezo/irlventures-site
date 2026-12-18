@@ -6,8 +6,9 @@
   <title>IRL Ventures LLC — Venture and Investment Firm</title>
   <meta name="description" content="IRL Ventures LLC is a privately held venture and investment firm in Miami. We use our own capital to back and build software and wellness companies.">
   <link rel="canonical" href="https://irlventures.xyz/">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-3 -4 44 44'%3E%3Crect x='-3' y='-4' width='44' height='44' rx='8' fill='%23faf8f3'/%3E%3Cpath fill='%23112942' d='M1 34 22 1 17 34Z'/%3E%3Cpath fill='%23e4643d' d='M21 34 24 12 37 34Z'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23faf9f5'/%3E%3Cpath d='M17 5a11 11 0 1 0 10 10' fill='none' stroke='%23112942' stroke-width='4' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23112942'/%3E%3Ccircle cx='24' cy='8' r='4' fill='%23e4643d'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="/styles.css">
+  <script defer src="/assets/field.js"></script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -29,9 +30,10 @@
   <a class="skip-link" href="#main">Skip to main content</a>
   <header class="wrap">
     <a class="wordmark" href="/" aria-current="page">
-      <svg width="38" height="36" viewBox="0 0 38 36" aria-hidden="true">
-        <path fill="currentColor" d="M1 34 22 1 17 34Z"/>
-        <path fill="#e4643d" d="M21 34 24 12 37 34Z"/>
+      <svg width="38" height="36" viewBox="0 0 36 36" aria-hidden="true">
+        <path d="M19 3a15 15 0 1 0 14 14" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round"/>
+        <circle cx="18" cy="18" r="5" fill="currentColor"/>
+        <circle cx="29" cy="7" r="4.5" fill="var(--accent)"/>
       </svg>
       IRL Ventures
     </a>
@@ -53,7 +55,21 @@
           <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M10 2v15m-6-6 6 6 6-6"/></svg>
         </a>
       </div>
-      <img class="bay" src="/assets/bay.svg" alt="" width="800" height="520">
+      <div class="field" aria-hidden="true">
+        <svg viewBox="-160 -100 320 200" fill="none" stroke="currentColor">
+          <g id="orbits" stroke-width=".5">
+            <ellipse rx="88" ry="39"/>
+            <ellipse rx="88" ry="39" transform="rotate(15)"/>
+            <ellipse rx="88" ry="39" transform="rotate(30)"/>
+          </g>
+          <use href="#orbits" transform="rotate(45)"/>
+          <use href="#orbits" transform="rotate(90)"/>
+          <use href="#orbits" transform="rotate(135)"/>
+          <ellipse rx="144" ry="52" transform="rotate(-21)" stroke="var(--accent)" stroke-width=".6"/>
+          <circle r="10" fill="var(--accent)" stroke="none"/>
+        </svg>
+        <canvas aria-hidden="true"></canvas>
+      </div>
     </div>
 
     <section id="approach" class="wrap band">
@@ -80,11 +96,8 @@
         </div>
         <div>
           <svg viewBox="0 0 44 44" aria-hidden="true">
-            <g stroke="var(--accent)">
-              <path d="M12 25a10 10 0 0 1 20 0" fill="var(--accent)"/>
-              <path d="M22 4v5M7 10l4 4m26-4-4 4M2 19l5 1m35-1-5 1"/>
-            </g>
-            <path d="M2 26h40M7 32h30m-23 6h16"/>
+            <path d="M21 40V28l9-11M21 28l-9-8M21 28C10 28 4 22 4 12c11 0 17 6 17 16Z"/>
+            <path stroke="var(--accent)" d="M22 23C22 11 29 5 40 5c0 11-6 18-18 18Z"/>
           </svg>
           <h3>Leave people better off</h3>
           <p>Success means people are calmer, healthier and more connected because of what we build.</p>
@@ -128,19 +141,18 @@
             </div>
           </div>
           <p class="intro">Azulita helps people heal and expand their consciousness: to slow down, listen to themselves and come back to who they are.</p>
-          <p>Coaching, mindfulness and presence for women in Kendall, Miami.</p>
+          <p class="detail">Coaching, mindfulness and presence for women in Kendall, Miami.</p>
           <a class="button" href="https://azulita.co">Visit Azulita Wellness <svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 16 16 4M4 4h12v12"/></svg></a>
         </div>
-        <div class="preview waves" aria-hidden="true">
-          <svg viewBox="0 0 540 320" preserveAspectRatio="xMidYMid slice">
-            <circle cx="298" cy="147" r="71" fill="var(--accent)"/>
-            <path fill="var(--paper)" opacity=".65" d="m165 111 112-2 17 4zm147 23 98-4 20 4zm-83 8 44-1-20 3z"/>
-            <path fill="#88b6ca" d="M0 177Q85 140 221 170T540 147V320H0Z"/>
-            <path fill="#5289a6" d="M0 211Q91 228 224 190T540 202V320H0Z"/>
-            <path fill="#326580" d="M0 174C187 182 283 316 540 194V320H0Z"/>
-            <path fill="#193f5e" d="M0 260C225 333 354 185 540 231V320H0Z"/>
-            <path fill="none" stroke="#f6fafb" opacity=".65" stroke-width="1.5" d="M0 187C187 195 283 329 540 207M0 244C225 317 354 169 540 215"/>
+        <div class="preview bloom" aria-hidden="true">
+          <svg viewBox="-100 -100 200 200" fill="none" stroke="currentColor">
+            <use href="#orbits"/>
+            <use href="#orbits" transform="rotate(45)"/>
+            <use href="#orbits" transform="rotate(90)"/>
+            <use href="#orbits" transform="rotate(135)"/>
+            <circle r="8" fill="var(--accent)" stroke="none"/>
           </svg>
+          <canvas aria-hidden="true"></canvas>
         </div>
       </article>
       <p class="tools">We also run a <a href="/internal-app/">private finance application</a> for internal use.</p>
